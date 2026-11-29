@@ -83,6 +83,7 @@ in
         map (target: lib.nameValuePair "${target}/${skill.name}" { source = skill.source; }) [
           ".agents/skills"
           ".claude/skills"
+          ".gemini/config/skills"
         ]
       ) skills
     );
