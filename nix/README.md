@@ -70,10 +70,13 @@ disabled. Activation leaves manually installed, undeclared packages in place.
 ## Amphetamine
 
 nix-darwin installs Amphetamine through `programs.mas` and leaves updates to
-the App Store. It applies [these preferences](darwin/modules/amphetamine.json) on each
-switch. They allow display sleep but keep the Mac awake with the lid closed,
-even on battery. If the power adapter triggers are missing after the first
-install, open and quit Amphetamine, then run the switch command again.
+the App Store. Each switch applies only the [listed preferences](darwin/modules/amphetamine.json)
+and leaves other settings untouched. The display can sleep while the Mac
+stays awake with the lid closed, even on battery.
+
+The `Trigger Data` setting replaces the entire trigger list with the two power
+adapter triggers. If they are missing after the first install, open and quit
+Amphetamine, then run the switch command again.
 
 ## Troubleshooting
 
