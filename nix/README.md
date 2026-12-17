@@ -19,6 +19,9 @@ Restart the shell after the installer finishes.
 
 ## First Switch
 
+Sign in to the Mac App Store before switching so Homebrew can install
+Amphetamine through `mas`.
+
 ```sh
 nix --extra-experimental-features "nix-command flakes" build .#darwinConfigurations.macbook.system
 sudo ./result/sw/bin/darwin-rebuild switch --flake 'path:.#macbook'
@@ -62,6 +65,11 @@ Open a new terminal to start fish with starship.
 Declare apps and CLI tools in [homebrew.nix](darwin/modules/homebrew.nix).
 Homebrew and its taps are pinned in `flake.lock`, so Homebrew auto-update is
 disabled. Activation leaves manually installed, undeclared packages in place.
+
+Amphetamine uses [these preferences](darwin/modules/amphetamine.json) on each
+switch. They allow display sleep but keep the Mac awake with the lid closed,
+even on battery. If the power adapter triggers are missing after the first
+install, open and quit Amphetamine, then run the switch command again.
 
 ## Troubleshooting
 

@@ -38,6 +38,8 @@
         DSDontWriteNetworkStores = true;
         DSDontWriteUSBStores = true;
       };
+
+      "com.if.Amphetamine" = builtins.fromJSON (builtins.readFile ./amphetamine.json);
     };
   };
 }

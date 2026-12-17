@@ -29,8 +29,11 @@
 
     brews = [
       "agent-browser"
+      "mas"
       "witr"
     ];
+
+    masApps.Amphetamine = 937984704;
 
     casks = [
       "google-chrome"
