@@ -19,10 +19,6 @@ Restart the shell after the installer finishes.
 
 ## First Switch
 
-You can switch before signing in to the Mac App Store. If Amphetamine fails
-to install, the switch continues. Sign in and run the switch again to retry.
-If your account has never downloaded Amphetamine, get it in the App Store first.
-
 ```sh
 nix --extra-experimental-features "nix-command flakes" build .#darwinConfigurations.macbook.system
 sudo ./result/sw/bin/darwin-rebuild switch --flake 'path:.#macbook'
@@ -67,17 +63,6 @@ Declare apps and CLI tools in [homebrew.nix](darwin/modules/homebrew.nix).
 Homebrew and its taps are pinned in `flake.lock`, so Homebrew auto-update is
 disabled. Activation leaves manually installed, undeclared packages in place.
 
-## Amphetamine
-
-nix-darwin installs Amphetamine through `programs.mas` and leaves updates to
-the App Store. Each switch applies only the [listed preferences](darwin/modules/amphetamine.json)
-and leaves other settings untouched. The display can sleep while the Mac
-stays awake with the lid closed, even on battery.
-
-The `Trigger Data` setting replaces the entire trigger list with the two power
-adapter triggers. If they are missing after the first install, open and quit
-Amphetamine, then run the switch command again.
-
 ## Troubleshooting
 
 If activation reports conflicting files, back up only the reported files and
@@ -93,3 +78,7 @@ mv ~/.config/fish/config.fish ~/.config/fish/config.fish.before-home-manager
 - A failed legacy `nixpkgs` channel download does not block this flake-based setup.
 - Home Manager uses `~/.config/git/config`; check for duplicate settings in `~/.gitconfig`.
 - Select installed fonts in your terminal's own preferences.
+- If Amphetamine is missing, sign in to the Mac App Store, get the app once,
+  then rerun `switch`.
+- Each `switch` replaces all Amphetamine triggers. If the power adapter triggers
+  are missing, open and quit Amphetamine, then rerun `switch`.
