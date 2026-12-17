@@ -16,6 +16,12 @@
     };
   };
 
+  programs.mas = {
+    enable = true;
+    update = false;
+    packages.Amphetamine = 937984704;
+  };
+
   homebrew = {
     enable = true;
     taps = builtins.attrNames config.nix-homebrew.taps;

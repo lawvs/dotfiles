@@ -78,3 +78,7 @@ mv ~/.config/fish/config.fish ~/.config/fish/config.fish.before-home-manager
 - A failed legacy `nixpkgs` channel download does not block this flake-based setup.
 - Home Manager uses `~/.config/git/config`; check for duplicate settings in `~/.gitconfig`.
 - Select installed fonts in your terminal's own preferences.
+- If Amphetamine is missing, sign in to the Mac App Store, get the app once,
+  then rerun `switch`.
+- Each `switch` replaces all Amphetamine triggers. If the power adapter triggers
+  are missing, open and quit Amphetamine, then rerun `switch`.

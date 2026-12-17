@@ -1,0 +1,44 @@
+{
+  "Allow Closed-Display Sleep": 0,
+  "Allow Display Sleep": 1,
+  "Always Ask to End For Low Battery": 1,
+  "Enable Statistics": 0,
+  "Enable Triggers": 1,
+  "End Session On Low Battery": 1,
+  "End Sessions On Forced Sleep": 1,
+  "End Sessions when FUS": 1,
+  "Low Battery Percent": 30,
+  "Start Session At Launch": 1,
+  "Start Session On Wake": 1,
+  "Trigger Data": [
+    {
+      "ActivateOnAC": "0",
+      "ActivateOnNoAC": "0",
+      "AllowDisplaySleep": true,
+      "AndOr": "0",
+      "BatteryThreshold": "50.000000",
+      "Enabled": true,
+      "Name": "Disconnect power adapter",
+      "RequireAC": "0",
+      "RequireNoAC": "1",
+      "Screen Saver Delay": 5,
+      "Screen Saver Exceptions": [],
+      "TypeIDs": ["8"]
+    },
+    {
+      "ActivateOnAC": "0",
+      "ActivateOnNoAC": "0",
+      "AllowSysSleepOnClsdDisp": false,
+      "AndOr": "0",
+      "BatteryThreshold": "50.000000",
+      "Enabled": true,
+      "Name": "Connect power adapter",
+      "RequireAC": "1",
+      "RequireNoAC": "0",
+      "Screen Saver Delay": 5,
+      "Screen Saver Exceptions": [],
+      "TypeIDs": ["8"]
+    }
+  ],
+  "cdmEnabled": true
+}
