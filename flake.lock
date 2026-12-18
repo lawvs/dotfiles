@@ -3,11 +3,11 @@
     "AminBlg-SimpleEnglish": {
       "flake": false,
       "locked": {
-        "lastModified": 1794331093,
-        "narHash": "sha256-/2IZGQg5RaXsbB2a+anFlD6lLFIOuBzJxXCZVDNhW8I=",
+        "lastModified": 1797332291,
+        "narHash": "sha256-q1bVvi5BnqLcgqCZJMdYUkSrI2bC6rCGGugjb0Pop+8=",
         "owner": "AminBlg",
         "repo": "SimpleEnglish",
-        "rev": "300432a9e4c473229a7049ab61b8ca2522d9214c",
+        "rev": "734fff77690391ec107790eb8faebf2af599d28d",
         "type": "github"
       },
       "original": {
@@ -19,11 +19,11 @@
     "antfu-skills": {
       "flake": false,
       "locked": {
-        "lastModified": 1795739766,
-        "narHash": "sha256-HHc2baoEU7n9m04HTnp4uFwtUZqmn6Cc80ABLToBVWo=",
+        "lastModified": 1797306013,
+        "narHash": "sha256-Do7U/alGl6IOPHSP5vKeGB0HxeVLEMA2pTEyHKGXav4=",
         "owner": "antfu",
         "repo": "skills",
-        "rev": "0ecc25a6dcc805074133f7315fb6965450c70990",
+        "rev": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
         "type": "github"
       },
       "original": {
@@ -35,11 +35,11 @@
     "ayghri-i-have-adhd": {
       "flake": false,
       "locked": {
-        "lastModified": 1796142684,
-        "narHash": "sha256-yI2h/hKjkqL1cqfaILCgeOmbV52kpz8Hl04lRG3SIFk=",
+        "lastModified": 1796882999,
+        "narHash": "sha256-CflypQ4xAqRdxFW9/PaPawlDcl1r80Se/qdPxitKbB8=",
         "owner": "ayghri",
         "repo": "i-have-adhd",
-        "rev": "08ef2113990e2578f5f3097763211f0d53dc0f87",
+        "rev": "658a9d0ff51e087300d864d8fa3569426337f997",
         "type": "github"
       },
       "original": {
@@ -89,11 +89,11 @@
     "homebrew-cask": {
       "flake": false,
       "locked": {
-        "lastModified": 1796343240,
-        "narHash": "sha256-dX/MDWUe/k0tf43xVQCPpE8drpkhXpKxzN5wViNzBMA=",
+        "lastModified": 1797553963,
+        "narHash": "sha256-UyKYqsNuZMfHSS9CDsp43MwFAPB8FtqwY+nZQmNLwVM=",
         "owner": "homebrew",
         "repo": "homebrew-cask",
-        "rev": "c63a14bbdd03612590b8f3765681d6d002c05d02",
+        "rev": "792c5c08ad93026e325fc3350c58bdecbb32ed5e",
         "type": "github"
       },
       "original": {
@@ -105,11 +105,11 @@
     "homebrew-core": {
       "flake": false,
       "locked": {
-        "lastModified": 1796346493,
-        "narHash": "sha256-4xNh+dqURygXNMt8zgvK1eeNQbJ4RQcyWg+jvxho7mA=",
+        "lastModified": 1797556361,
+        "narHash": "sha256-6ghVSBsXC0WLC6jAdsbIRHg85fqNW+OUXVufkPIBLGI=",
         "owner": "homebrew",
         "repo": "homebrew-core",
-        "rev": "798967221e2ba61b0581e58b0eec322460c17a62",
+        "rev": "fe905a76504da6b4bc8b3af2a1dbee4c32eb5ea0",
         "type": "github"
       },
       "original": {
@@ -121,11 +121,11 @@
     "mattpocock-skills": {
       "flake": false,
       "locked": {
-        "lastModified": 1796320682,
-        "narHash": "sha256-60VEq7tar9Cp98YSg6VqwP/a2c+GYA0IOlYrORXYzsk=",
+        "lastModified": 1797499423,
+        "narHash": "sha256-DyMKTrOgl2y2Zzw8jMeSJmXpaeDROrUUjrPlN+H3fsM=",
         "owner": "mattpocock",
         "repo": "skills",
-        "rev": "58af1d77d729302e277e034758973e42561a63f8",
+        "rev": "61703f8f71d668e40369940cc95e0d758d02e67b",
         "type": "github"
       },
       "original": {
@@ -175,11 +175,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797390001,
-        "narHash": "sha256-65Soi9IxolEH8dC8pdd11Bbc4xsdtRZe/VNzbP0anvU=",
+        "lastModified": 1797528191,
+        "narHash": "sha256-lSO+SzMc9Q0Fn8LR+Zts/gChTHWjP2ueswnv3x/e67w=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "25bbbdd79c2b985a8a8ae35b038b22408b2eea94",
+        "rev": "ed6469a1edf67078e198fe16bb792bd6e69ad662",
         "type": "github"
       },
       "original": {
@@ -207,11 +207,11 @@
     "vercel-labs-agent-browser": {
       "flake": false,
       "locked": {
-        "lastModified": 1796340505,
-        "narHash": "sha256-b6wwyA6+1T+pSdJXWODr5a3pUNyFv+wg3QmFkJSDfj4=",
+        "lastModified": 1797521807,
+        "narHash": "sha256-qevj5kxEm03qKLQv529nMS5EHclRifB0jdN/trvebuQ=",
         "owner": "vercel-labs",
         "repo": "agent-browser",
-        "rev": "90266338233d36efad9d037c989d7e70e67cb321",
+        "rev": "6ae27c024db71c8a597b78c4591a2c1d5e635e72",
         "type": "github"
       },
       "original": {
